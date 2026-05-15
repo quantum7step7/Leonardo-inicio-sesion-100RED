@@ -1,0 +1,79 @@
+[Fri May 15 18:21:02 2026] PHP 8.2.12 Development Server (http://127.0.0.1:59069) started
+[Fri May 15 18:21:04 2026] 127.0.0.1:64039 Accepted
+[Fri May 15 18:21:04 2026] 127.0.0.1:64039 [200]: GET /alta_cuenta.php
+[Fri May 15 18:21:04 2026] 127.0.0.1:64039 Closing
+[Fri May 15 18:21:17 2026] 127.0.0.1:62493 Accepted
+[Fri May 15 18:21:17 2026] 127.0.0.1:62493 [200]: GET /alta_cuenta.php
+[Fri May 15 18:21:17 2026] 127.0.0.1:62493 Closing
+[Fri May 15 18:25:39 2026] 127.0.0.1:53057 Accepted
+[Fri May 15 18:25:39 2026] 127.0.0.1:53057 [404]: GET / - No such file or directory
+[Fri May 15 18:25:39 2026] 127.0.0.1:53057 Closing
+[Fri May 15 18:25:39 2026] 127.0.0.1:60228 Accepted
+[Fri May 15 18:25:39 2026] 127.0.0.1:60228 [404]: GET /favicon.ico - No such file or directory
+[Fri May 15 18:25:39 2026] 127.0.0.1:60228 Closing
+[Fri May 15 18:25:46 2026] 127.0.0.1:52266 Accepted
+[Fri May 15 18:25:46 2026] 127.0.0.1:52266 [200]: GET /alta_cuenta.php
+[Fri May 15 18:25:46 2026] 127.0.0.1:52266 Closing
+[Fri May 15 18:25:46 2026] 127.0.0.1:54204 Accepted
+[Fri May 15 18:25:46 2026] 127.0.0.1:54204 [200]: GET /tema_aurora.css
+[Fri May 15 18:25:46 2026] 127.0.0.1:54204 Closing
+[Fri May 15 18:33:23 2026] 127.0.0.1:50461 Accepted
+[Fri May 15 18:33:23 2026] 127.0.0.1:50461 [302]: POST /alta_cuenta.php
+[Fri May 15 18:33:23 2026] 127.0.0.1:50461 Closing
+[Fri May 15 18:33:23 2026] 127.0.0.1:64955 Accepted
+[Fri May 15 18:33:23 2026] 127.0.0.1:64955 [200]: GET /acceso_panel.php
+[Fri May 15 18:33:23 2026] 127.0.0.1:64955 Closing
+[Fri May 15 18:33:23 2026] 127.0.0.1:58629 Accepted
+[Fri May 15 18:33:23 2026] 127.0.0.1:58629 [200]: GET /tema_aurora.css
+[Fri May 15 18:33:23 2026] 127.0.0.1:58629 Closing
+[Fri May 15 18:33:45 2026] 127.0.0.1:57115 Accepted
+[Fri May 15 18:33:45 2026] 127.0.0.1:57115 [302]: POST /acceso_panel.php
+[Fri May 15 18:33:45 2026] 127.0.0.1:57115 Closing
+[Fri May 15 18:33:45 2026] 127.0.0.1:55380 Accepted
+[Fri May 15 18:33:45 2026] 127.0.0.1:55380 [200]: GET /panel_usuario.php
+[Fri May 15 18:33:45 2026] 127.0.0.1:55380 Closing
+[Fri May 15 18:33:45 2026] 127.0.0.1:64938 Accepted
+[Fri May 15 18:33:45 2026] 127.0.0.1:64938 [200]: GET /tema_aurora.css
+[Fri May 15 18:33:45 2026] 127.0.0.1:64938 Closing
+[Fri May 15 18:34:14 2026] 127.0.0.1:57547 Accepted
+[Fri May 15 18:34:14 2026] 127.0.0.1:57547 [200]: POST /panel_usuario.php
+[Fri May 15 18:34:14 2026] 127.0.0.1:57547 Closing
+[Fri May 15 18:34:14 2026] 127.0.0.1:52606 Accepted
+[Fri May 15 18:34:14 2026] 127.0.0.1:52606 [200]: GET /tema_aurora.css
+[Fri May 15 18:34:14 2026] 127.0.0.1:52606 Closing
+[Fri May 15 18:34:25 2026] 127.0.0.1:54570 Accepted
+[Fri May 15 18:34:25 2026] 127.0.0.1:54570 [200]: GET /clave_segura.php
+[Fri May 15 18:34:25 2026] 127.0.0.1:54570 Closing
+[Fri May 15 18:34:25 2026] 127.0.0.1:62105 Accepted
+[Fri May 15 18:34:25 2026] 127.0.0.1:62105 [200]: GET /tema_aurora.css
+[Fri May 15 18:34:25 2026] 127.0.0.1:62105 Closing
+[Fri May 15 18:34:32 2026] 127.0.0.1:51476 Accepted
+[Fri May 15 18:34:33 2026] 127.0.0.1:51476 [200]: POST /clave_segura.php
+[Fri May 15 18:34:33 2026] 127.0.0.1:51476 Closing
+[Fri May 15 18:34:33 2026] 127.0.0.1:57029 Accepted
+[Fri May 15 18:34:33 2026] 127.0.0.1:57029 [200]: GET /tema_aurora.css
+[Fri May 15 18:34:33 2026] 127.0.0.1:57029 Closing
+[Fri May 15 18:34:36 2026] 127.0.0.1:62664 Accepted
+[Fri May 15 18:34:36 2026] 127.0.0.1:62664 [200]: GET /panel_usuario.php
+[Fri May 15 18:34:36 2026] 127.0.0.1:62664 Closing
+[Fri May 15 18:34:36 2026] 127.0.0.1:63184 Accepted
+[Fri May 15 18:34:36 2026] 127.0.0.1:63184 [200]: GET /tema_aurora.css
+[Fri May 15 18:34:36 2026] 127.0.0.1:63184 Closing
+[Fri May 15 18:34:38 2026] 127.0.0.1:64327 Accepted
+[Fri May 15 18:34:38 2026] 127.0.0.1:64327 [302]: GET /salida_sistema.php
+[Fri May 15 18:34:38 2026] 127.0.0.1:64327 Closing
+[Fri May 15 18:34:38 2026] 127.0.0.1:53310 Accepted
+[Fri May 15 18:34:38 2026] 127.0.0.1:53310 [200]: GET /acceso_panel.php
+[Fri May 15 18:34:38 2026] 127.0.0.1:53310 Closing
+[Fri May 15 18:34:38 2026] 127.0.0.1:61688 Accepted
+[Fri May 15 18:34:38 2026] 127.0.0.1:61688 [200]: GET /tema_aurora.css
+[Fri May 15 18:34:38 2026] 127.0.0.1:61688 Closing
+[Fri May 15 18:34:43 2026] 127.0.0.1:58131 Accepted
+[Fri May 15 18:34:43 2026] 127.0.0.1:58131 [302]: POST /acceso_panel.php
+[Fri May 15 18:34:43 2026] 127.0.0.1:58131 Closing
+[Fri May 15 18:34:43 2026] 127.0.0.1:55390 Accepted
+[Fri May 15 18:34:43 2026] 127.0.0.1:55390 [200]: GET /panel_usuario.php
+[Fri May 15 18:34:43 2026] 127.0.0.1:55390 Closing
+[Fri May 15 18:34:43 2026] 127.0.0.1:63979 Accepted
+[Fri May 15 18:34:43 2026] 127.0.0.1:63979 [200]: GET /tema_aurora.css
+[Fri May 15 18:34:43 2026] 127.0.0.1:63979 Closing
